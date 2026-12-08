@@ -1,3 +1,14 @@
+> **Upstream mirror — do not modify.**
+>
+> This repository is a read-only mirror of [`MystenLabs/fastcrypto`](https://github.com/MystenLabs/fastcrypto).
+> `rtd` consumes it through a pinned `rev` in its `Cargo.toml`, so any commit made here would
+> silently diverge from upstream and break reproducibility.
+>
+> The crate names (`fastcrypto`) are third-party identifiers and are **not** part of the LinkU
+> brand: they must not be renamed to `rtd-*`. Branding applies only to the chain itself.
+>
+> To pick up upstream changes, bump the `rev` in `rtd` instead of patching this mirror.
+
 # fastcrypto
 
 [![crate][crate-image]][crate-link]
